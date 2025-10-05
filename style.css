@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@300;400;700&display=swap');
+
+*{
+  padding: 0;
+  margin: 0;
+  font-family: 'Poppins',sans-serif;
+}
+
+body{
+  background-color: black;
+}
+
+.main{
+  background-image: url(assets/img/bg.jpg);
+  background-position: center center;
+  background-size:max(1200px 100vw);
+  background-repeat: no-repeat;
+  height: 78vh;
+  position: relative;
+}
+
+.main .block{
+  height: 78vh;
+  width: 100%;
+  background-color: black;
+  position: absolute;
+  top: 0%;
+  opacity: 0.68;
+}
+
+nav{
+  max-width: 60vw;
+  justify-content: space-between;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  height: 63px;
+}
+
+nav img{
+  color: red;
+  width: 114px;
+  position: relative;
+  z-index: 10;
+}
+
+nav button{
+  position: relative;
+  z-index: 10;
+}
+
+.hero{
+  font-family: "Martel Sans", sans-serif;
+  height: calc(100% - 62px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  position: relative;
+  gap: 23px;
+  padding: 0 30px;
+}
+
+.hero> :nth-child(1) {
+    font-family: 'Poppins', sans-serif;
+    font-weight: bolder;
+    font-size: 40px;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 400;
+    font-size: 24px;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+
+.seperation{
+  height: 5px;
+  background-color: grey;
+  opacity: 0.5;
+}
+
+.btn{
+  border-radius: 1px solid white;
+  border-radius: 4px;
+  color: white;
+  background-color: rgba(243, 243, 243, 0.024);
+  font-weight: 400;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+
+.btn-red{
+background-color: red;
+  color: white;
+  padding: 3px 24px;
+  font-size: 20px;
+  border-radius: 3px;
+  font-weight: 400;
+}
+
+.hero-buttons{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.main input{
+  padding: 9px 101px 8px 14px;
+  font-size: 12px;
+  border-radius: 4px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  border: 1px solid rgba(228, 228, 228, 0.5);
+}
+
+.btn-red-sm{
+  background-color: red;
+  color: white;
+}
+
+.first{
+  display: flex;
+  justify-content: center;
+  max-width: 70vw;
+  margin: auto;
+  color: white;
+  justify-content: center;
+  align-items: center;
+}
+
+.secImg {
+    position: relative;
+}
+
+.secImg img {
+  padding-top: 5px;
+    width: 555px;
+    position: relative;
+    z-index: 10;
+}
+
+.secImg video {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 505px;
+padding-right: 3px;
+}
+
+section.first>div {
+    display: flex;
+    flex-direction: column;
+    padding: 34px 0;
+}
+
+section.first>div :nth-child(1) {
+    font-size: 48px;
+    font-weight: bolder;
+}
+
+
+section.first>div :nth-child(2) {
+    font-size: 16px
+}
